@@ -448,7 +448,10 @@ function App() {
       )}
 
       <footer className="App-footer">
-        <p>Built with ❤️ by NovaVista | v1.1 Alpha - Optimized</p>
+        <a href="https://instagram.com/novavista.solutions" target="_blank" rel="noopener noreferrer">
+          <img src={`${process.env.PUBLIC_URL}/novavista.svg`} alt="NovaVista Solutions" width="150" height="91" />
+        </a>
+        <p>v1.1 Alpha - Optimized</p>
       </footer>
     </div>
   );
